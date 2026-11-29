@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:54:59.094Z",
+ "updated": "2026-11-29T15:55:33.782Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -569,6 +569,19 @@
      "tier": 4,
      "pos": 1,
      "peakTier": 4,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "3f76f8a7-1350-47ee-bc8e-6a8f82f27124",
+   "name": "LeosAnimeWaifu",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
      "peakPos": 1
     }
    }
