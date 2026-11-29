@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:59:26.221Z",
+ "updated": "2026-11-29T17:21:40.256Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -336,6 +336,19 @@
      "pos": 0,
      "peakTier": 3,
      "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "9a6f82d2-e041-4a4e-b579-d35d0f912561",
+   "name": "Flipthepower",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
     }
    }
   },
