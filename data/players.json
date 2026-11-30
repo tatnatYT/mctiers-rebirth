@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:59:00.286Z",
+ "updated": "2026-11-30T13:35:28.408Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -1025,6 +1025,19 @@
      "tier": 3,
      "pos": 1,
      "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "fbcab354-8a6b-4526-a355-f5e92cd59504",
+   "name": "Tykarex",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 1,
+     "peakTier": 4,
      "peakPos": 1
     }
    }
