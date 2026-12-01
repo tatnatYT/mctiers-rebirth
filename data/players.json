@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:13:38.241Z",
+ "updated": "2026-12-01T00:00:23.912Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -864,6 +864,19 @@
    "uuid": "1ca675a6-56df-43ce-8146-dea5a192a6fb",
    "name": "Redredo_",
    "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "6bdf8665-3afe-435a-9e86-ca133c517dca",
+   "name": "Rimro",
+   "region": "nasa",
    "tiers": {
     "mace": {
      "tier": 3,
