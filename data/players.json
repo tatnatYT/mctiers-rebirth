@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:20:23.156Z",
+ "updated": "2026-12-01T16:02:46.839Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -909,6 +909,19 @@
      "pos": 1,
      "peakTier": 3,
      "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "864c7ab5-17c4-40fd-b290-8a4628f928ce",
+   "name": "SEBASpro0516",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 0,
+     "peakTier": 4,
+     "peakPos": 0
     }
    }
   },
