@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:51:46.923Z",
+ "updated": "2026-12-02T20:02:33.463Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -323,6 +323,19 @@
      "pos": 1,
      "peakTier": 3,
      "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "3ec2e956-ea62-4e13-8698-7a755a835ebd",
+   "name": "Elmizx",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 0,
+     "peakTier": 4,
+     "peakPos": 0
     }
    }
   },
