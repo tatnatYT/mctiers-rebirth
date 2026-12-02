@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:02:46.839Z",
+ "updated": "2026-12-02T19:51:46.923Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -786,6 +786,19 @@
    "uuid": "ff1698d1-3dd9-4baa-b1bf-1ac63feb9323",
    "name": "Nekfron",
    "region": "nasa",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "025d2e88-6092-4ded-a0d5-b1ae58f633cf",
+   "name": "Odypro",
+   "region": "eu",
    "tiers": {
     "mace": {
      "tier": 3,
