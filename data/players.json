@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:02:33.463Z",
+ "updated": "2026-12-05T07:26:37.249Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -414,6 +414,19 @@
      "pos": 1,
      "peakTier": 3,
      "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "ed07ae42-e959-44fe-b9de-024525587ff9",
+   "name": "Goneformonths",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 0,
+     "peakTier": 3,
+     "peakPos": 0
     }
    }
   },
