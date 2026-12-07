@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:24:15.162Z",
+ "updated": "2026-12-07T11:50:34.069Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -840,8 +840,8 @@
    "region": "asau",
    "tiers": {
     "mace": {
-     "tier": 4,
-     "pos": 1,
+     "tier": 5,
+     "pos": 0,
      "peakTier": 3,
      "peakPos": 1
     }
