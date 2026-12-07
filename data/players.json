@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:08:39.827Z",
+ "updated": "2026-12-07T11:24:15.162Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -1207,6 +1207,19 @@
      "tier": 3,
      "pos": 1,
      "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "e1ff68fc-ebe3-487c-958a-9f4f159a1eb9",
+   "name": "Voidless____",
+   "region": "asau",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 1,
+     "peakTier": 4,
      "peakPos": 1
     }
    }
