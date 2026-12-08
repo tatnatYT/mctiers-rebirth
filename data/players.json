@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:50:34.069Z",
+ "updated": "2026-12-08T21:21:13.196Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -1273,6 +1273,19 @@
      "pos": 0,
      "peakTier": 5,
      "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "7ef02677-d100-4ee5-a84d-2c248edbc7b7",
+   "name": "ZoeyTheCatgirl",
+   "region": "nasa",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 1,
+     "peakTier": 4,
+     "peakPos": 1
     }
    }
   },
