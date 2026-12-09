@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:10:25.730Z",
+ "updated": "2026-12-09T13:51:53.006Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -735,8 +735,8 @@
    "region": "eu",
    "tiers": {
     "mace": {
-     "tier": 3,
-     "pos": 1,
+     "tier": 4,
+     "pos": 0,
      "peakTier": 3,
      "peakPos": 1
     }
