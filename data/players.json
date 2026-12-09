@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:35:20.222Z",
+ "updated": "2026-12-09T00:12:54.190Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -304,6 +304,19 @@
    "uuid": "97001b9c-a4a2-46a8-a0aa-356a4d81919f",
    "name": "EditorGoesAllIn",
    "region": "asau",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 0,
+     "peakTier": 3,
+     "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "ea3dd636-d9ea-4134-ba94-fb566ab81ae4",
+   "name": "eggschan",
+   "region": null,
    "tiers": {
     "mace": {
      "tier": 3,
