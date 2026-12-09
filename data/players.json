@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:51:53.006Z",
+ "updated": "2026-12-09T13:59:40.812Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -909,6 +909,19 @@
      "pos": 0,
      "peakTier": 5,
      "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "dadd05d5-e1a2-41bc-be3e-de5f7d9fffee",
+   "name": "PigeonHighOnWeed",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 1,
+     "peakTier": 4,
+     "peakPos": 1
     }
    }
   },
