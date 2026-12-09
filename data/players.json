@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:12:54.190Z",
+ "updated": "2026-12-09T00:13:05.018Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -316,7 +316,7 @@
   {
    "uuid": "ea3dd636-d9ea-4134-ba94-fb566ab81ae4",
    "name": "eggschan",
-   "region": null,
+   "region": "nasa",
    "tiers": {
     "mace": {
      "tier": 3,
