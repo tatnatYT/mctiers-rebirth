@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:05:33.621Z",
+ "updated": "2026-12-12T19:04:01.945Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -83,6 +83,19 @@
    "uuid": "a56a420d-4870-4ade-a54c-2479bde87ea6",
    "name": "AmazeyGoesAllIn",
    "region": "asau",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "664b9663-8242-41dd-9815-fb180a8cb481",
+   "name": "Anonimowy0",
+   "region": "eu",
    "tiers": {
     "mace": {
      "tier": 3,
