@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:57:56.366Z",
+ "updated": "2026-12-12T17:23:37.110Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -18,6 +18,19 @@
    "uuid": "52522709-069e-40c7-8abe-41af758d33c8",
    "name": "_Cherrypepsi",
    "region": "nasa",
+   "tiers": {
+    "mace": {
+     "tier": 5,
+     "pos": 0,
+     "peakTier": 5,
+     "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "5f645a89-1a9a-40e3-a5c5-d44c6a0d69d0",
+   "name": "AdoptedBear",
+   "region": "eu",
    "tiers": {
     "mace": {
      "tier": 5,
