@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:23:37.110Z",
+ "updated": "2026-12-12T17:32:28.391Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -732,6 +732,19 @@
   {
    "uuid": "3f76f8a7-1350-47ee-bc8e-6a8f82f27124",
    "name": "LeosAnimeWaifu",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "e17f75b9-6a94-4848-90e6-5a9eedadf724",
+   "name": "LosKabanos",
    "region": "eu",
    "tiers": {
     "mace": {
