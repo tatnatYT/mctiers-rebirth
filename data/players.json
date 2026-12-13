@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:38:20.469Z",
+ "updated": "2026-12-13T07:42:43.181Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -1058,6 +1058,19 @@
   {
    "uuid": "f2f41641-3287-42fa-9475-ea0bcbb6a084",
    "name": "qNava",
+   "region": "asau",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
+    }
+   }
+  },
+  {
+   "uuid": "52e797f8-f28c-4fa1-98cf-2f2795519977",
+   "name": "RabbitGoesRogue",
    "region": "asau",
    "tiers": {
     "mace": {
