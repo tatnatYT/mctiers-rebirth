@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:04:01.945Z",
+ "updated": "2026-12-13T07:31:57.348Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -345,10 +345,10 @@
    "region": "nasa",
    "tiers": {
     "mace": {
-     "tier": 3,
-     "pos": 0,
-     "peakTier": 3,
-     "peakPos": 0
+     "tier": 2,
+     "pos": 1,
+     "peakTier": 2,
+     "peakPos": 1
     }
    }
   },
