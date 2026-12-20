@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:08:22.086Z",
+ "updated": "2026-12-20T20:20:48.344Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -414,6 +414,19 @@
      "pos": 0,
      "peakTier": 3,
      "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "fd67055b-2715-454e-8961-b121be06ebdc",
+   "name": "euuy",
+   "region": "eu",
+   "tiers": {
+    "mace": {
+     "tier": 3,
+     "pos": 1,
+     "peakTier": 3,
+     "peakPos": 1
     }
    }
   },
