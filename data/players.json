@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:57:10.833Z",
+ "updated": "2026-12-22T07:14:58.850Z",
  "players": [
   {
    "uuid": "d181dda4-3750-44f3-9143-bcb5c495f046",
@@ -1143,6 +1143,19 @@
      "pos": 0,
      "peakTier": 5,
      "peakPos": 0
+    }
+   }
+  },
+  {
+   "uuid": "064a8dda-9412-4c1f-bb4e-ac6c3754d0bb",
+   "name": "ryaanu",
+   "region": "asau",
+   "tiers": {
+    "mace": {
+     "tier": 4,
+     "pos": 1,
+     "peakTier": 4,
+     "peakPos": 1
     }
    }
   },
